@@ -1,0 +1,39 @@
+{
+    "history": [
+        {
+            "id": 1,
+            "seccion": "La llegada",
+            "texto": "El sonido rítmico de las olas golpeando las rocas te arranca del rincón oscuro de tu mente. Abres los ojos y lo primero que sientes es el ardor del sol tropical y un peso frío y asfixiante en tu tobillo derecho."
+        },
+        {
+            "id": 2,
+            "seccion": "El trasfondo",
+            "texto": "No recuerdas mucho. Solo los gritos, el olor a azufre y las manos masivas y verdosas de los orcos cerrándose sobre ti. No sabes por qué te eligieron, ni por qué te arrojaron a este pedazo de tierra olvidado en medio del océano."
+        },
+        {
+            "id": 3,
+            "seccion": "El conflicto",
+            "texto": "Al intentar levantarte, un arrastre pesado y metálico sobre la arena te devuelve al suelo. Tu tobillo está aprisionado por un grillete de hierro forjado, conectado por tres eslabones gruesos a una bola de metal macizo del tamaño de una cabeza humana."
+        },
+        {
+            "id": 4,
+            "seccion": "El objetivo",
+            "texto": "A unos metros, clavada en el tronco de un pino solitario, brilla una vieja hacha de hierro. El objetivo del juego es lograr cortar la cadena de hierro que tienes en el tobillo para poder salir de la isla construyendo un barco para escapar."
+        },
+        {
+            "id": 5,
+            "seccion": "La mecánica",
+            "texto": "Para lograr este objetivo, primero tendrás que pasar por un largo entrenamiento cortando madera con tu hacha para ganar fuerza, resistencia y precisión."
+        },
+        {
+            "id": 6,
+            "seccion": "La mecánica",
+            "texto": "Tu hacha tiene un nivel que aumenta a medida que cortas madera. A mayor nivel, más efectivo serás en el corte de árboles, tambien tiene una rapidez y una durabilidad que se reducirá con el uso."
+        },
+        {
+            "id": 7,
+            "seccion": "La mecánica",
+            "texto": "Cada arbol tiene un nivel y una cantidad de vida, a mayor nivel, más vida tendrá el arbol y necesitas un hacha del mismo nivel del arbol para cortarlo."
+        }
+    ]
+}

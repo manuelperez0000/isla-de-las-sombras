@@ -1,0 +1,9 @@
+{
+    "actions": [
+        "woodCutting",
+        "exploration",
+        "cortarPierna",
+        "createAxe",
+        "createSheep"
+    ]
+}
